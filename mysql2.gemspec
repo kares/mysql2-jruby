@@ -11,6 +11,12 @@ Gem::Specification.new do |s|
                   'requires MySQL Connector/J JDBC driver.'
   s.authors  = ['Karol Bucek']
   s.homepage = 'https://github.com/kares/mysql2-jruby'
+  s.metadata = {
+    'source_code_uri' => 'https://github.com/kares/mysql2-jruby',
+    'bug_tracker_uri' => 'https://github.com/kares/mysql2-jruby/issues',
+    'changelog_uri'   => 'https://github.com/kares/mysql2-jruby/blob/main/CHANGELOG.md',
+    'funding_uri'     => 'https://github.com/sponsors/kares',
+  }
 
   s.required_ruby_version = '>= 3.1' # >= JRuby 9.4
   s.requirements << "jar com.mysql:mysql-connector-j, >= #{Mysql2::MINIMAL_CONNECTOR_VERSION}"

@@ -1,7 +1,10 @@
 # Mysql2 (JRuby)
 
-JRuby-native implementation of [mysql2](https://github.com/brianmario/mysql2) b
-acked by the **MySQL Connector/J** JDBC driver instead of *libmysqlclient*.
+[![CI](https://github.com/kares/mysql2-jruby/actions/workflows/test.yml/badge.svg)](https://github.com/kares/mysql2-jruby/actions/workflows/test.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/kares)
+
+JRuby-native implementation of [mysql2](https://github.com/brianmario/mysql2) backed
+by the **MySQL Connector/J** JDBC driver instead of *libmysqlclient*.
 
 **NOTE:** primary goal of this gem is **ActiveRecord compatibility**: letting Rails
 applications run on JRuby using Rails's stock `mysql2` adapter completely unmodified; 
@@ -12,7 +15,7 @@ rather than replicating every low-level *libmysqlclient* C API feature.
 **Requirements:** JRuby `>= 9.4`, Java `>= 11`, and MySQL Connector/J `>= 8.4.0`.
 
 To run `ActiveRecord`'s `mysql2` adapter unmodified, gem is published under the 
-**`mysql2`** name (as a `-java` variant) in a https://gem.coop/ namespace:
+**`mysql2`** name (as a `-java` variant) in a https://gem.coop namespace:
 
 ```ruby
 source "https://rubygems.org"
@@ -185,6 +188,11 @@ RAILS=../rails jruby -S rake rails:test      # full suite; TEST=test/cases/... t
 
 Per-test skips live in `test/rails/excludes/mysql2/` (and `test/mysql2/excludes.txt` for the
 upstream spec suite); set `NO_EXCLUDES=true` to run without them.
+
+## Support
+
+For commercial support, invoiced sponsorship, or help with JRuby/Rails upgrades and production
+issues, reach out via [kares.org](https://kares.org).
 
 ## License
 
